@@ -120,7 +120,7 @@ Ako želite doprinijeti:
 
 ---
 
-# ## 📬 Kontakt
+# 📬 Kontakt
 Za pitanja ili sugestije obratite nam se putem GitHub Issues ili direktno autorima projekta.
 
 ---
