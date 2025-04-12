@@ -1,7 +1,7 @@
 Dobrodošli u Wiki stranicu projekta **AI Maze Solver**! Ovdje ćete pronaći detaljne informacije o funkcionalnostima, korištenim tehnologijama, načinu korištenja i strukturi projekta.
 
 ---
-
+# 📌 Sadržaj 
 - [O projektu](https://chatgpt.com/c/67da8f64-1894-800f-ac1b-cc0d2a823e2b?model=gpt-4o#o-projektu)
 - [Funkcionalnosti](https://chatgpt.com/c/67da8f64-1894-800f-ac1b-cc0d2a823e2b?model=gpt-4o#funkcionalnosti)
 - [Algoritmi](https://chatgpt.com/c/67da8f64-1894-800f-ac1b-cc0d2a823e2b?model=gpt-4o#algoritmi)
