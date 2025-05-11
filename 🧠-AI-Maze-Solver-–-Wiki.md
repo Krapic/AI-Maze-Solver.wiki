@@ -2,15 +2,14 @@ Dobrodošli u Wiki stranicu projekta **AI Maze Solver**! Ovdje ćete pronaći de
 
 ---
 # 📌 Sadržaj 
-- [O projektu](https://chatgpt.com/c/67da8f64-1894-800f-ac1b-cc0d2a823e2b?model=gpt-4o#o-projektu)
-- [Funkcionalnosti](https://chatgpt.com/c/67da8f64-1894-800f-ac1b-cc0d2a823e2b?model=gpt-4o#funkcionalnosti)
-- [Algoritmi](https://chatgpt.com/c/67da8f64-1894-800f-ac1b-cc0d2a823e2b?model=gpt-4o#algoritmi)
-- [Instalacija](https://chatgpt.com/c/67da8f64-1894-800f-ac1b-cc0d2a823e2b?model=gpt-4o#instalacija)
-- [Korištenje](https://chatgpt.com/c/67da8f64-1894-800f-ac1b-cc0d2a823e2b?model=gpt-4o#kori%C5%A1tenje)
-- [Struktura projekta](https://chatgpt.com/c/67da8f64-1894-800f-ac1b-cc0d2a823e2b?model=gpt-4o#struktura-projekta)
-- [Doprinos](https://chatgpt.com/c/67da8f64-1894-800f-ac1b-cc0d2a823e2b?model=gpt-4o#doprinos)
-- [Kontakt](https://chatgpt.com/c/67da8f64-1894-800f-ac1b-cc0d2a823e2b?model=gpt-4o#kontakt)
-
+- [O projektu](#o-projektu)
+- [Funkcionalnosti](#funkcionalnosti)
+- [Algoritmi](#algoritmi)
+- [Instalacija](#instalacija)
+- [Korištenje](#korištenje)
+- [Struktura projekta](#struktura-projekta)
+- [Doprinos](#doprinos)
+- [Kontakt](#kontakt)
 ---
 
 # 🧩 O projektu
