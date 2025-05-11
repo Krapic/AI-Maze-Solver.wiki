@@ -12,12 +12,12 @@ Dobrodošli u Wiki stranicu projekta **AI Maze Solver**! Ovdje ćete pronaći de
 - [Kontakt](#kontakt)
 ---
 
-# 🧩 O projektu
+#🧩 O projektu
 **AI Maze Solver** je interaktivna edukativna aplikacija razvijena u sklopu kolegija *Programsko inženjerstvo*. Projekt omogućuje generiranje labirinata različitih težina te njihovo rješavanje korištenjem AI algoritama s vizualizacijom i analizom performansi.
 
 ---
 
-# 🎯 Funkcionalnosti
+#🎯 Funkcionalnosti
 - Generiranje nasumičnih labirinata s prilagodbom težine (easy, medium, hard)
 - Rješavanje labirinta algoritmima:
   - BFS (Breadth-First Search)
@@ -29,19 +29,19 @@ Dobrodošli u Wiki stranicu projekta **AI Maze Solver**! Ovdje ćete pronaći de
 
 ---
 
-# 🧠 Algoritmi
-## 🔵 BFS
+#🧠 Algoritmi
+##🔵 BFS
 Pretražuje u slojevima i garantira najkraći put.
 
-## 🔴 DFS
+##🔴 DFS
 Ide duboko u jedan smjer. Brz, ali ne jamči optimalnost.
 
-## ⭐ A*
+##⭐ A*
 Kombinira stvarnu udaljenost i heuristiku (npr. Manhattan) za inteligentno usmjeravanje pretrage.
 
 ---
 
-# ⚙️ Instalacija
+#⚙️ Instalacija
 1. Klonirajte repozitorij:
    ```bash
    git clone https://github.com/korisnicko-ime/AI-Labirint-Project.git
@@ -58,7 +58,7 @@ Kombinira stvarnu udaljenost i heuristiku (npr. Manhattan) za inteligentno usmje
 
 ---
 
-# 🕹️ Korištenje
+#🕹️ Korištenje
 1. Pokrenite aplikaciju:
    ```bash
    python src/main.py
@@ -69,7 +69,7 @@ Kombinira stvarnu udaljenost i heuristiku (npr. Manhattan) za inteligentno usmje
 
 ---
 
-# 📁 Struktura projekta
+#📁 Struktura projekta
 ```
 AI-Maze-Solver/
 ├── docs/                        # Dokumentacija i mediji (slike, GIF-ovi za prezentaciju)
@@ -106,7 +106,7 @@ AI-Maze-Solver/
 ```
 ---
 
-# 🤝 Doprinos
+#🤝 Doprinos
 Projekt je razvijen timski. Svi komentari su dobrodošli, poboljšanja i pull requestovi.
 
 Ako želite doprinijeti:
@@ -117,7 +117,7 @@ Ako želite doprinijeti:
 
 ---
 
-# 📬 Kontakt
+#📬 Kontakt
 Za pitanja ili sugestije obratite nam se putem GitHub Issues ili direktno autorima projekta.
 
 ---
