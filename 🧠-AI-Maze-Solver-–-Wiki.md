@@ -2,7 +2,7 @@ Dobrodošli u Wiki stranicu projekta **AI Maze Solver**! Ovdje ćete pronaći de
 
 ---
 # 📌 Sadržaj 
-- [O projektu](#o-projektu)
+- [O projektu](# 🧩 O projektu)
 - [Funkcionalnosti](#funkcionalnosti)
 - [Algoritmi](#algoritmi)
 - [Instalacija](#instalacija)
