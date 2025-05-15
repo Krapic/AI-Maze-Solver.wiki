@@ -1,6 +1,7 @@
 Dobrodošli u Wiki stranicu projekta **AI Maze Solver**! Ovdje ćete pronaći detaljne informacije o funkcionalnostima, korištenim tehnologijama, načinu korištenja i strukturi projekta.
 
 ---
+
 # 📌 Sadržaj 
 - [O projektu](#-o-projektu)
 - [Funkcionalnosti](#-funkcionalnosti)
@@ -10,6 +11,7 @@ Dobrodošli u Wiki stranicu projekta **AI Maze Solver**! Ovdje ćete pronaći de
 - [Struktura projekta](#-struktura-projekta)
 - [Doprinos](#-doprinos)
 - [Kontakt](#-kontakt)
+
 ---
 
 # 🧩 O projektu
@@ -29,6 +31,27 @@ Dobrodošli u Wiki stranicu projekta **AI Maze Solver**! Ovdje ćete pronaći de
 
 ---
 
+## 🗂️ Planiranje projekta
+
+U sklopu planiranja korištene su dvije tehnike za organizaciju i praćenje zadataka:
+
+### 📌 PERT dijagram
+Dijagram prikazuje redoslijed zadataka, međuzavisnosti i kritični put razvoja projekta.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Krapic/AI-Maze-Solver/main/docs/PERT-tehnika.png" alt="PERT dijagram toka aktivnosti" width="700"/>
+</p>
+
+### 📌 Work Breakdown Structure (WBS)
+WBS definira hijerarhijsku razradu svih aktivnosti i komponenti potrebnih za realizaciju projekta.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Krapic/AI-Maze-Solver/main/docs/WBS.png" alt="Hijerarhijska razrada zadataka (WBS)" width="700"/>
+</p>
+
+
+---
+
 # 🧠 Algoritmi
 ## 🔵 BFS
 Pretražuje u slojevima i garantira najkraći put.
@@ -44,7 +67,7 @@ Kombinira stvarnu udaljenost i heuristiku (npr. Manhattan) za inteligentno usmje
 # ⚙️ Instalacija
 1. Klonirajte repozitorij:
    ```bash
-   git clone https://github.com/korisnicko-ime/AI-Labirint-Project.git
+   git clone https://github.com/Krapic/AI-Maze-Solver.git
    ```
 2. Preporučeno: kreirajte virtualno okruženje
    ```bash
