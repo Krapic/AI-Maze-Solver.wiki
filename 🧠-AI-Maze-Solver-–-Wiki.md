@@ -5,6 +5,7 @@ Dobrodošli u Wiki stranicu projekta **AI Maze Solver**! Ovdje ćete pronaći de
 # 📌 Sadržaj 
 - [O projektu](#-o-projektu)
 - [Funkcionalnosti](#-funkcionalnosti)
+- [Planiranje projekta](#-struktura-projekta)
 - [Algoritmi](#-algoritmi)
 - [Instalacija](#%EF%B8%8F-instalacija)
 - [Korištenje](#%EF%B8%8F-korištenje)
